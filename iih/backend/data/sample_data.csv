@@ -1,0 +1,11 @@
+Order_ID,Part_Name,Plant_Location,Warehouse,Destination_Dealer,Distance_km,Transport_Mode,Current_Stock,Reorder_Level,Predicted_Demand,Lead_Time_days,Supplier,Delay_Risk
+2001,Engine Block,Chennai_Plant,WH_Chennai,Dealer_Coimbatore,500,Truck,120,150,200,3,Supplier_A,High
+2002,Brake Pads,Hosur_Plant,WH_Hosur,Dealer_Madurai,420,Van,300,200,250,2,Supplier_B,Low
+2003,Battery Unit,Chennai_Plant,WH_Ennore,Dealer_Salem,340,Truck,80,100,160,4,Supplier_C,High
+2004,Alternator,Bangalore_Plant,WH_Bangalore,Dealer_Bangalore,150,Van,250,180,220,2,Supplier_A,Low
+2005,Spark Plugs,Chennai_Plant,WH_Chennai,Dealer_Trichy,280,Truck,400,250,300,1,Supplier_B,Low
+2006,Suspension System,Hosur_Plant,WH_Hosur,Dealer_Erode,350,Truck,90,120,140,3,Supplier_D,High
+2007,Transmission Oil,Chennai_Plant,WH_Ennore,Dealer_Pondicherry,200,Van,500,300,350,2,Supplier_C,Low
+2008,Fuel Tank,Bangalore_Plant,WH_Bangalore,Dealer_Mysore,450,Truck,60,80,110,4,Supplier_A,High
+2009,Radiator,Chennai_Plant,WH_Chennai,Dealer_Coimbatore,500,Truck,150,100,180,3,Supplier_B,Low
+2010,Control Module,Hosur_Plant,WH_Hosur,Dealer_Madurai,420,Van,200,150,190,2,Supplier_C,Low
